@@ -1,0 +1,21 @@
+{
+    "manifest_version": 3,
+    "name": "Performance Optimizer Popup",
+    "version": "1.0.0",
+    "description": "Analyze any site instantly and review Core Web Vitals with optimization suggestions.",
+    "permissions": [
+        "tabs",
+        "activeTab"
+    ],
+    "host_permissions": [
+        "http://localhost:4000/*"
+    ],
+    "action": {
+        "default_popup": "popup.html",
+        "default_icon": {
+            "16": "icon-16.svg",
+            "48": "icon-48.svg",
+            "128": "icon-128.svg"
+        }
+    }
+}

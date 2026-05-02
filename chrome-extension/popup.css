@@ -1,0 +1,97 @@
+:root {
+    color-scheme: dark;
+    font-family: Inter, system-ui, sans-serif;
+    background: #050816;
+    color: #e2e8f0;
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+}
+
+.panel {
+    padding: 16px;
+}
+
+h1 {
+    margin: 0 0 6px;
+    font-size: 18px;
+}
+
+.subtitle {
+    margin: 0 0 16px;
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+button {
+    width: 100%;
+    border: none;
+    border-radius: 999px;
+    padding: 12px;
+    background: #0ea5e9;
+    color: #020617;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.15s ease;
+}
+
+button:hover {
+    transform: translateY(-1px);
+}
+
+.status {
+    margin-top: 12px;
+    font-size: 12px;
+    color: #94a3b8;
+}
+
+.result {
+    margin-top: 18px;
+}
+
+.metric-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.metric-card {
+    border-radius: 18px;
+    background: rgba(15, 23, 42, 0.95);
+    padding: 10px;
+    text-align: center;
+}
+
+.metric-card span {
+    display: block;
+    color: #94a3b8;
+    font-size: 11px;
+}
+
+.metric-card strong {
+    display: block;
+    margin-top: 6px;
+    font-size: 18px;
+}
+
+.suggestions {
+    margin-top: 14px;
+}
+
+.suggestions h2 {
+    margin: 0 0 8px;
+    font-size: 13px;
+}
+
+.suggestions ul {
+    margin: 0;
+    padding-left: 18px;
+    color: #cbd5e1;
+    font-size: 12px;
+}
+
+.hidden {
+    display: none;
+}

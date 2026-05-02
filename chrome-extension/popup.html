@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Performance Optimizer</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="panel">
+      <h1>Perf Optimizer</h1>
+      <p class="subtitle">Audit the active tab with Core Web Vitals insight.</p>
+      <button id="auditButton">Audit current page</button>
+      <div id="status" class="status">Ready</div>
+      <div id="result" class="result hidden">
+        <div class="metric-grid">
+          <div class="metric-card"><span>LCP</span><strong id="lcp">—</strong></div>
+          <div class="metric-card"><span>CLS</span><strong id="cls">—</strong></div>
+          <div class="metric-card"><span>FID</span><strong id="fid">—</strong></div>
+        </div>
+        <div class="suggestions">
+          <h2>Suggestions</h2>
+          <ul id="suggestionList"></ul>
+        </div>
+      </div>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>
